@@ -1,0 +1,20 @@
+{
+    "name": "antarian/ddd",
+    "description": "DDD tutorial",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Antarian\\Ddd\\": "src/",
+            "Domain\\": "domain/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Peter Labos",
+            "email": "peter.labos@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
